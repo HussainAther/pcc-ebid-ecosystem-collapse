@@ -1,0 +1,5 @@
+requested,harvest,control,observed,final_stock,collapse_time
+resilient,0.1,0.15,resilient,0.902032708527521,nan
+stressed,0.35,0.2,stressed,0.502007444308407,nan
+degraded,0.6,0.55,degraded,0.2502630152730843,nan
+collapsed,0.35,0.15,collapsed,1e-08,18.94
